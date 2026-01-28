@@ -1,0 +1,40 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background: #f3f3f4;
+    color: #333;
+}
+nav{
+    background-color:black;
+    color:rgb(255, 253, 253);
+    display:flex;
+    justify-self: space-between;
+    padding: 10px 1px;
+    position: static;
+    width: 100%;
+    top:0;
+    
+    
+}
+li{
+    list-style: none;
+    padding: 0 px;
+}
+.imga{
+    width:27px;
+    height:27px;
+    border-radius:50%;
+    overflow: hidden; 
+    margin-left:auto;
+}
+.logo-name {
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+font-size: 20px;
+
+}
